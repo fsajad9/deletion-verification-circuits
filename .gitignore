@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+src/results/
+src/pilot/
+figures/
+*.out
+*.err
+.DS_Store
