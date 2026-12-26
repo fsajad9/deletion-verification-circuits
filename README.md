@@ -1,6 +1,6 @@
 # Reversible Quantum Circuits for Single-Deletion Verification
 
-Code and data for the paper **"Reversible Quantum Circuits for Single-Deletion Verification: From Prefix Scans to Tree Reduction"** by Sajad Fathi Hafshejan (University of Lethbridge).
+Code and data for the paper **"Resource-Efficient Reversible Quantum Circuits for Single-Deletion Verification via Tree Reduction"** by Sajad Fathi Hafshejan (University of Lethbridge).
 
 The circuits decide the single-deletion predicate F(c, x): whether a received word `x` of length n−1 can be obtained from a candidate codeword `c` of length n by deleting exactly one symbol. The decision is written into one output qubit, and every ancilla is returned to |0⟩, so the verifier can run coherently inside a larger quantum algorithm such as Grover search over candidates.
 
